@@ -22,6 +22,7 @@
     "RUNPUB_MAX_PUBLIC_WEBSOCKETS": "128",
     "RUNPUB_REQUESTS_PER_MINUTE": "600",
     "RUNPUB_SIGNUPS_ENABLED": "true",
+    "RUNPUB_GITHUB_CLIENT_ID": "Ov23liWk3boAlgp613Aj",
     "RUNPUB_FREE_MAX_SERVICES": "10"
   },
   "durable_objects": {
